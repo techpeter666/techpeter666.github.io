@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="zh-Hant" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
